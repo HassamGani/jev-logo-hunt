@@ -2,9 +2,11 @@
 
 Find the TypeSafe AI logo among the pink glyphs in Zach’s puzzle. OpenCV scans the board at multiple scales and picks five distinct locations. Jev sees the official reference plus five enlarged crops in reading order. Its visual choice selects the final coordinates.
 
+![Original challenge image from @prodnotgod showing pink glyphs on a black background](puzzle.png)
+
 ## Run
 
-Save the puzzle image as `puzzle.png`. Create a key in the [TypeSafe console](https://console.typesafe.ai/) and set `TYPESAFE_API_KEY` in your shell.
+Create a key in the [TypeSafe console](https://console.typesafe.ai/) and set `TYPESAFE_API_KEY` in your shell.
 
 ```sh
 python3 -m venv .venv
