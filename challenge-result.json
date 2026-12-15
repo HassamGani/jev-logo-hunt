@@ -1,0 +1,25 @@
+{
+  "center_px": [
+    1186,
+    614
+  ],
+  "box_xywh": [
+    1176,
+    599,
+    21,
+    30
+  ],
+  "correlation": 0.9064,
+  "jev": {
+    "type": "choice",
+    "choice": "D",
+    "confidence": 1.0,
+    "probabilities": {
+      "A": 0.0,
+      "B": 0.0,
+      "C": 0.0,
+      "D": 1.0,
+      "E": 0.0
+    }
+  }
+}
